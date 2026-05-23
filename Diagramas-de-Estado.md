@@ -41,7 +41,7 @@ Esta página reúne os diagramas de estados das classes principais.
 
 ## Estado de Tarifa
 
-![Estado de Tarifa](./imagens/estados/tarifa.png)
+<img width="920" height="557" alt="{C3C168F0-79F2-43F8-9DA6-532943322F8F}" src="https://github.com/user-attachments/assets/d8ceeb80-e153-45b2-812c-69766761ffcd" />
 
 ---
 
