@@ -53,58 +53,58 @@ Esta página reúne os diagramas de sequência dos casos de uso.
 
 ## UC-09: Calcular tarifa
 
-![Sequência UC-09](./imagens/sequencia/uc-09-calcular-tarifa.png)
+<img width="712" height="653" alt="{B762D2CE-2FF7-4C32-B7EE-CB6C1887D94D}" src="https://github.com/user-attachments/assets/bfc0e62b-79f6-4810-8538-601796c45014" />
 
 ---
 
 ## UC-10: Aplicar descontos e créditos
 
-![Sequência UC-10](./imagens/sequencia/uc-10-aplicar-descontos-creditos.png)
+<img width="799" height="603" alt="{EDEB36E3-200D-4FFB-BA82-A5D34297D50D}" src="https://github.com/user-attachments/assets/e4dcc1a8-7e84-49fd-849b-08c71e247548" />
 
 ---
 
 ## UC-11: Processar pagamento
 
-![Sequência UC-11](./imagens/sequencia/uc-11-processar-pagamento.png)
+<img width="944" height="645" alt="{554A116C-0393-4191-829F-004DDE75B4FB}" src="https://github.com/user-attachments/assets/895d5ce9-08b9-422b-815c-7a43b679c9c1" />
 
 ---
 
 ## UC-12: Cadastrar veículo
 
-![Sequência UC-12](./imagens/sequencia/uc-12-cadastrar-veiculo.png)
+<img width="547" height="381" alt="{96E0EA2C-0334-422D-A39C-943C99405E20}" src="https://github.com/user-attachments/assets/3cb7c17d-f854-48b0-a0df-e02d5b198892" />
 
 ---
 
 ## UC-13: Gerenciar zonas
 
-![Sequência UC-13](./imagens/sequencia/uc-13-gerenciar-zonas.png)
+<img width="479" height="485" alt="{0BF8259F-AF41-48AF-B50C-6F42151359D4}" src="https://github.com/user-attachments/assets/f4957d15-445a-4064-b92e-ed7756b0fce7" />
 
 ---
 
 ## UC-14: Consultar histórico de viagens
 
-![Sequência UC-14](./imagens/sequencia/uc-14-consultar-historico-viagens.png)
+<img width="508" height="421" alt="{38E1C672-F941-4107-A8DD-1491E47FC536}" src="https://github.com/user-attachments/assets/04d91bb8-71e8-4942-bea8-8c14b2df0f3c" />
 
 ---
 
 ## UC-15: Gerar relatórios operacionais
 
-![Sequência UC-15](./imagens/sequencia/uc-15-gerar-relatorios-operacionais.png)
+<img width="560" height="481" alt="{2A8A3293-BA5A-477A-9775-14420CAC1DE3}" src="https://github.com/user-attachments/assets/2808f6af-7727-4077-8d16-5fdd2f1c40d2" />
 
 ---
 
 ## UC-16: Monitorar frota
 
-![Sequência UC-16](./imagens/sequencia/uc-16-monitorar-frota.png)
+<img width="518" height="453" alt="{CFBD985D-CE6D-41DF-BEFB-617F1C775DA8}" src="https://github.com/user-attachments/assets/4e123fad-b21f-4f53-a8ff-443141cdca1f" />
 
 ---
 
 ## UC-17: Gerar ordem de serviço
 
-![Sequência UC-17](./imagens/sequencia/uc-17-gerar-ordem-servico.png)
+<img width="789" height="543" alt="{FA332166-E980-4516-A104-7DDB53DB8B81}" src="https://github.com/user-attachments/assets/083be61e-d117-42f7-aabc-3953046e6bd8" />
 
 ---
 
 ## UC-18: Executar manutenção ou recolhimento
 
-![Sequência UC-18](./imagens/sequencia/uc-18-executar-manutencao-recolhimento.png)
+<img width="612" height="622" alt="{E85BC584-A88E-42E0-A584-6C35A6698855}" src="https://github.com/user-attachments/assets/b5d93783-ea44-4073-8623-ff2fb97f2a5b" />
