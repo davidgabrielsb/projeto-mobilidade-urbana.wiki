@@ -107,3 +107,9 @@
 ## UC-18: Executar manutenção ou recolhimento
 
 <img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/7967128a-a50f-4712-bda4-2e190f377cec" />
+
+---
+
+## Casos de Uso
+
+<img width="1090" height="686" alt="{E54123C3-F5DB-4814-89DF-77D5DFDC2B97}" src="https://github.com/user-attachments/assets/83f2cab6-9582-4f48-a6d3-4334764af93a" />
